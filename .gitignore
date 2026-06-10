@@ -1,0 +1,9 @@
+# Секреты и личные данные — НИКОГДА не коммитить
+.env
+.state.json
+transcripts/
+
+# Прочее
+node_modules/
+.DS_Store
+*.log
