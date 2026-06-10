@@ -29,7 +29,7 @@ action items. Больше не нужно вручную лазить в Zoom �
 ### Вариант А — как скилл для Claude Code (рекомендую)
 
 ```bash
-git clone https://github.com/<твой-логин>/zoom-transcripts.git \
+git clone https://github.com/Viktor-drake/zoom-transcripts.git \
   ~/.claude/skills/zoom-transcripts
 ```
 
@@ -41,7 +41,7 @@ git clone https://github.com/<твой-логин>/zoom-transcripts.git \
 ### Вариант Б — просто скрипт
 
 ```bash
-git clone https://github.com/<твой-логин>/zoom-transcripts.git
+git clone https://github.com/Viktor-drake/zoom-transcripts.git
 cd zoom-transcripts
 ```
 
